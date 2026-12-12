@@ -1,0 +1,133 @@
+{
+  "data": [
+    {
+      "mal_id": 2,
+      "title": "Berserk",
+      "original_title": "ベルセルク",
+      "alternative_titles": ["Berserk: The Prototype"],
+      "author": "Kentaro Miura",
+      "release_date": "1989-08-25",
+      "status": "Publishing",
+      "genres": ["Dark Fantasy", "Action", "Seinen"],
+      "chapters": null,
+      "score": 9.47,
+      "synopsis": "Guts, un ancien mercenaire solitaire, parcourt un monde medieval sombre et impitoyable marque par sa marque du sacrifice.",
+      "media": {
+        "cover": "assets/images/berserk.jpg",
+        "trailer": "https://www.youtube.com/watch?v=IXL5r3n862U",
+        "audio": ""
+      },
+      "characters": [
+        {"name": "Guts", "role": "Main"},
+        {"name": "Griffith", "role": "Main"},
+        {"name": "Casca", "role": "Main"}
+      ]
+    },
+    {
+      "mal_id": 1706,
+      "title": "JoJo Part 7: Steel Ball Run",
+      "original_title": "スティール・ボール・ラン",
+      "alternative_titles": ["Steel Ball Run"],
+      "author": "Hirohiko Araki",
+      "release_date": "2004-01-19",
+      "status": "Finished",
+      "genres": ["Seinen", "Action", "Aventure"],
+      "chapters": 96,
+      "score": 9.32,
+      "synopsis": "En 1890, une course hippique transcontinentale a travers les Etats-Unis cache une quete autour des reliques saintes.",
+      "media": {
+        "cover": "assets/images/sbr.jpg",
+        "trailer": "https://www.youtube.com/watch?v=b51C8AbRDGU",
+        "audio": ""
+      },
+      "characters": [
+        {"name": "Johnny Joestar", "role": "Main"},
+        {"name": "Gyro Zeppeli", "role": "Main"}
+      ]
+    },
+    {
+      "mal_id": 656,
+      "title": "Vagabond",
+      "original_title": "バガボンド",
+      "alternative_titles": [],
+      "author": "Takehiko Inoue",
+      "release_date": "1998-09-03",
+      "status": "On Hiatus",
+      "genres": ["Seinen", "Historique", "Action"],
+      "chapters": 327,
+      "score": 9.26,
+      "synopsis": "Le parcours initiatique de Shinmen Takezo, devenu le legendaire sabreur Miyamoto Musashi dans le Japon du XVIIe siecle.",
+      "media": {
+        "cover": "assets/images/vagabond.jpg",
+        "trailer": "https://youtube.com",
+        "audio": ""
+      },
+      "characters": [
+        {"name": "Musashi Miyamoto", "role": "Main"},
+        {"name": "Kojiro Sasaki", "role": "Main"}
+      ]
+    },
+    {
+      "mal_id": 13,
+      "title": "One Piece",
+      "original_title": "ワンピース",
+      "alternative_titles": [],
+      "author": "Eiichiro Oda",
+      "release_date": "1997-07-22",
+      "status": "Publishing",
+      "genres": ["Shonen", "Aventure", "Action"],
+      "chapters": null,
+      "score": 9.22,
+      "synopsis": "Monkey D. Luffy et son equipage parcourent Grand Line a la recherche du tresor ultime pour devenir le Roi des Pirates.",
+      "media": {
+        "cover": "assets/images/one_piece.jpg",
+        "trailer": "https://youtube.com",
+        "audio": ""
+      },
+      "characters": [
+        {"name": "Monkey D. Luffy", "role": "Main"},
+        {"name": "Roronoa Zoro", "role": "Main"}
+      ]
+    },
+    {
+      "mal_id": 1,
+      "title": "Monster",
+      "original_title": "モンスター",
+      "alternative_titles": [],
+      "author": "Naoki Urasawa",
+      "release_date": "1994-12-05",
+      "status": "Finished",
+      "genres": ["Thriller", "Seinen", "Mystere"],
+      "chapters": 162,
+      "score": 9.15,
+      "synopsis": "Le docteur Kenzo Tenma sauve la vie d'un jeune garcon qui se revele des annees plus tard etre un tueur en serie manipulateur.",
+      "media": {
+        "cover": "assets/images/monster.jpg",
+        "trailer": "https://youtube.com",
+        "audio": ""
+      },
+      "characters": [
+        {"name": "Kenzo Tenma", "role": "Main"},
+        {"name": "Johan Liebert", "role": "Main"}
+      ]
+    },
+    {"mal_id": 51, "title": "Slam Dunk", "author": "Takehiko Inoue", "status": "Finished", "genres": ["Sport", "Shonen"], "chapters": 276, "score": 9.08, "media": {"cover": "assets/images/slam_dunk.jpg", "trailer": "https://youtube.com", "audio": ""}, "characters": []},
+    {"mal_id": 642, "title": "Vinland Saga", "author": "Makoto Yukimura", "status": "Publishing", "genres": ["Seinen", "Historique", "Action"], "chapters": null, "score": 9.06, "media": {"cover": "assets/images/vinland_saga.jpg", "trailer": "https://youtube.com", "audio": ""}, "characters": []},
+    {"mal_id": 25, "title": "Fullmetal Alchemist", "author": "Hiromu Arakawa", "status": "Finished", "genres": ["Shonen", "Aventure", "Fantastique"], "chapters": 116, "score": 9.03, "media": {"cover": "assets/images/fma.jpg", "trailer": "https://youtube.com", "audio": ""}, "characters": []},
+    {"mal_id": 4632, "title": "Oyasumi Punpun", "author": "Inio Asano", "status": "Finished", "genres": ["Drame", "Seinen"], "chapters": 147, "score": 9.01, "media": {"cover": "assets/images/punpun.jpg", "trailer": "https://youtube.com", "audio": ""}, "characters": []},
+    {"mal_id": 70345, "title": "Grand Blue", "author": "Kenji Inoue", "status": "Publishing", "genres": ["Comedie", "Seinen"], "chapters": null, "score": 9.03, "media": {"cover": "assets/images/grand_blue.jpg", "trailer": "https://youtube.com", "audio": ""}, "characters": []},
+    {"mal_id": 16765, "title": "Kingdom", "author": "Yasuhisa Hara", "status": "Publishing", "genres": ["Historique", "Seinen", "Action"], "chapters": null, "score": 9.00, "media": {"cover": "assets/images/kingdom.jpg", "trailer": "https://youtube.com", "audio": ""}, "characters": []},
+    {"mal_id": 3, "title": "20th Century Boys", "author": "Naoki Urasawa", "status": "Finished", "genres": ["Thriller", "Science-Fiction"], "chapters": 249, "score": 8.95, "media": {"cover": "assets/images/20th_century_boys.jpg", "trailer": "https://youtube.com", "audio": ""}, "characters": []},
+    {"mal_id": 336, "title": "GTO: Great Teacher Onizuka", "author": "Tooru Fujisawa", "status": "Finished", "genres": ["Comedie", "Shonen"], "chapters": 208, "score": 8.88, "media": {"cover": "assets/images/gto.jpg", "trailer": "https://youtube.com", "audio": ""}, "characters": []},
+    {"mal_id": 657, "title": "Real", "author": "Takehiko Inoue", "status": "Publishing", "genres": ["Sport", "Drame"], "chapters": null, "score": 8.96, "media": {"cover": "assets/images/real.jpg", "trailer": "https://youtube.com", "audio": ""}, "characters": []},
+    {"mal_id": 1224, "title": "3-gatsu no Lion", "author": "Chica Umino", "status": "Publishing", "genres": ["Drame", "Tranche de vie"], "chapters": null, "score": 8.92, "media": {"cover": "assets/images/3gatsu.jpg", "trailer": "https://youtube.com", "audio": ""}, "characters": []},
+    {"mal_id": 104, "title": "Yotsuba to!", "author": "Kiyohiko Azuma", "status": "Publishing", "genres": ["Tranche de vie", "Comedie"], "chapters": null, "score": 8.89, "media": {"cover": "assets/images/yotsuba.jpg", "trailer": "https://youtube.com", "audio": ""}, "characters": []},
+    {"mal_id": 1474, "title": "Ashita no Joe", "author": "Asao Takamori", "status": "Finished", "genres": ["Sport", "Drame"], "chapters": 171, "score": 8.94, "media": {"cover": "assets/images/ashita_no_joe.jpg", "trailer": "https://youtube.com", "audio": ""}, "characters": []},
+    {"mal_id": 44489, "title": "Houseki no Kuni", "author": "Haruko Ichikawa", "status": "Finished", "genres": ["Fantastique", "Action"], "chapters": 108, "score": 8.96, "media": {"cover": "assets/images/houseki.jpg", "trailer": "https://youtube.com", "audio": ""}, "characters": []},
+    {"mal_id": 119161, "title": "Kaoru Hana wa Rin to Saku", "author": "Saka Mikami", "status": "Publishing", "genres": ["Romance", "Drame"], "chapters": null, "score": 8.88, "media": {"cover": "assets/images/kaoru_hana.jpg", "trailer": "https://youtube.com", "audio": ""}, "characters": []},
+    {"mal_id": 113138, "title": "Jujutsu Kaisen", "author": "Gege Akutami", "status": "Finished", "genres": ["Action", "Fantastique"], "chapters": 271, "score": 8.52, "media": {"cover": "assets/images/jjk.jpg", "trailer": "https://youtube.com", "audio": ""}, "characters": []},
+    {"mal_id": 116778, "title": "Chainsaw Man", "author": "Tatsuki Fujimoto", "status": "Publishing", "genres": ["Action", "Horreur"], "chapters": null, "score": 8.71, "media": {"cover": "assets/images/chainsaw_man.jpg", "trailer": "https://youtube.com", "audio": ""}, "characters": []},
+    {"mal_id": 126287, "title": "Sousou no Frieren", "author": "Kanehito Yamada", "status": "Publishing", "genres": ["Fantastique", "Aventure"], "chapters": null, "score": 8.84, "media": {"cover": "assets/images/frieren.jpg", "trailer": "https://youtube.com", "audio": ""}, "characters": []},
+    {"mal_id": 90125, "title": "Kaguya-sama: Love is War", "author": "Aka Akasaka", "status": "Finished", "genres": ["Romance", "Comedie"], "chapters": 281, "score": 8.91, "media": {"cover": "assets/images/kaguya.jpg", "trailer": "https://youtube.com", "audio": ""}, "characters": []},
+    {"mal_id": 100000, "title": "Spy x Family", "author": "Tatsuya Endo", "status": "Publishing", "genres": ["Action", "Comedie"], "chapters": null, "score": 8.90, "media": {"cover": "assets/images/spy_x_family.jpg", "trailer": "https://youtube.com", "audio": ""}, "characters": []}
+ ] }
